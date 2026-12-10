@@ -1,0 +1,9 @@
+.build/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+# Local-only files (exam brief, local tooling)
+BRIEF.md
+CLAUDE.md
+tools/
+reference/
